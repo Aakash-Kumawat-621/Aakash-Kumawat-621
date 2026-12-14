@@ -39,3 +39,10 @@
 - **HCL × JECRC Hackathon:** competed in Round 2
 - Joined NASA Space Apps, NVIDIA and Google Cloud hackathons
 - Led volunteer teams at Rising Rajasthan Summit
+
+<a href="https://gitscore.live/Aakash-Kumawat-621">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/Aakash-Kumawat-621?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/Aakash-Kumawat-621?style=card" alt="GitScore for Aakash-Kumawat-621" />
+  </picture>
+</a>
