@@ -19,8 +19,8 @@
 | [**Aarogya AI**](https://github.com/Aakash-Kumawat-621/Aarogya_AI) | Multimodal medical intelligence, deployed on AWS | FastAPI, Lambda, Bedrock, Pinecone, XGBoost, ResNet-50 |
 | [**Pathfinder.ai**](https://github.com/Aakash-Kumawat-621/Pathfinder.ai) | Personalized learning paths with hybrid ranking | FAISS HNSW, TF-IDF, A* search |
 | [**Sales & Supply Analytics**](https://github.com/Aakash-Kumawat-621/Enterprise-Sales-Supply-Dashboard) | Star-schema ETL on a **100K-row** dataset | Power BI, Streamlit |
-| **Iris** | Object detection and face recognition at **35 FPS** | YOLO, InsightFace |
-| **CreatorOS** | GenAI content copilot | AWS Bedrock, ECS Fargate |
+| [**Iris**](https://github.com/Aakash-Kumawat-621/IRIS) | Object detection and face recognition at **35 FPS** | YOLO, InsightFace |
+| [**CreatorOS**](https://github.com/Aakash-Kumawat-621/Creator_OS) | GenAI content copilot | AWS Bedrock, ECS Fargate |
 | **FinPlan AI** | Multi-agent financial planning | LangGraph, Qdrant, BGE-M3 |
 
 ### 🛠️ Tech stack
